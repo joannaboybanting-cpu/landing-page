@@ -221,5 +221,11 @@ a:focus-visible {
 
   .cta-box {
     padding: 30px 20px;
+  }/* FIX: hero image was squashed on phones */
+@media (max-width: 768px) {
+  .hero-image {
+    flex: none;
+    height: 200px;
   }
+}
   }
